@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.bancosangrefx.VentanaReqIsoController">
+   <children>
+      <Pane prefHeight="43.0" prefWidth="601.0" style="-fx-background-color: brown;">
+         <children>
+            <Text fill="#efe4e4" layoutX="205.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Formatos descargables" wrappingWidth="242.80337524414062">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <ImageView fitHeight="324.0" fitWidth="663.0" layoutX="32.0" layoutY="50.0" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@requisitos.png" />
+        </image>
+       </ImageView>
+      <Button layoutX="494.0" layoutY="361.0" mnemonicParsing="false" prefHeight="19.0" prefWidth="67.0" text="Imprimir" />
+      <ImageView fitHeight="25.0" fitWidth="42.0" layoutX="458.0" layoutY="361.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@print.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
