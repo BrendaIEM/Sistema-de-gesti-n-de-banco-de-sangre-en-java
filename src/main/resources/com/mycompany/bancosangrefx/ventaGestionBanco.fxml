@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.bancosangrefx.VentaGestionBancoController">
+   <children>
+      <Button fx:id="btnDonantes" alignment="BOTTOM_CENTER" layoutX="103.0" layoutY="62.0" mnemonicParsing="false" onAction="#abrirVentanaDonantes" prefHeight="114.0" prefWidth="130.0" style="-fx-background-color: #A52A2A;" text="DONANTES" textFill="#d9bbbb">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnHemocomponentes" alignment="BOTTOM_CENTER" contentDisplay="BOTTOM" layoutX="309.0" layoutY="62.0" mnemonicParsing="false" onAction="#abrirVentanaHemocomp" prefHeight="114.0" prefWidth="130.0" style="-fx-background-color: #A52A2A;" text="HEMOCOMPONENTES" textFill="#e2c3c3">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnPruebas" alignment="BOTTOM_CENTER" layoutX="103.0" layoutY="200.0" mnemonicParsing="false" onAction="#abrirVentanaPruebas" prefHeight="100.0" prefWidth="130.0" style="-fx-background-color: #A52A2A;" text="PRUEBAS CRUZADAS" textAlignment="CENTER" textFill="#ddc8c8">
+         <font>
+            <Font name="System Bold" size="11.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnRequisitos" alignment="BOTTOM_CENTER" layoutX="309.0" layoutY="200.0" mnemonicParsing="false" onAction="#abrirVentaRequisitos" prefHeight="100.0" prefWidth="130.0" style="-fx-background-color: #A52A2A;" text="REQUISITOS ISO" textFill="#ddcece">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="84.0" fitWidth="88.0" layoutX="124.0" layoutY="66.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@donante.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="84.0" fitWidth="89.0" layoutX="335.0" layoutY="66.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@unidad.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="69.0" fitWidth="105.0" layoutX="121.0" layoutY="209.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@pruebas.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="75.0" fitWidth="78.0" layoutX="334.0" layoutY="203.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@lista.png" />
+         </image>
+      </ImageView>
+      <Pane layoutY="-6.0" prefHeight="54.0" prefWidth="602.0" style="-fx-background-color: #A52A2A;">
+         <children>
+            <Text fill="#ebdfdf" layoutX="220.0" layoutY="31.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Banco de Sangre">
+               <font>
+                  <Font name="System Bold Italic" size="16.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
